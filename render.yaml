@@ -1,0 +1,17 @@
+# Plano gratuito, para testes: sem disco, os dados voltam aos exemplos a cada reinício.
+# Uso real: plano starter, com o disco abaixo, AMBIENTE=producao, sem EXEMPLOS, e BANCO=/dados/pizzaria.db
+services:
+  - type: web
+    name: pizzaria-gestao
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: node server/index.js
+    healthCheckPath: /saude
+    envVars:
+      - { key: AMBIENTE, value: teste }
+      - { key: EXEMPLOS, value: "sim" }
+      - { key: BANCO, value: /tmp/pizzaria.db }
+      - { key: ADMIN_USUARIO, value: dono }
+      - { key: ADMIN_SENHA, sync: false }
+    # disk: { name: dados, mountPath: /dados, sizeGB: 1 }
