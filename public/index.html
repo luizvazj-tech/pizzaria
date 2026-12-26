@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gestão da pizzaria</title>
+<meta name="claude:search" content="Sistema de gestão de pizzaria, no estilo de um pequeno ERP. A pessoa lança vendas, gastos, compras e perdas, monta fichas técnicas de pizzas, controla o estoque e compara quinzenas, meses e anos. Traz painel, DRE, fluxo de caixa e estimativa do Simples Nacional. Menu lateral preto, fundo claro, detalhes em dourado e vermelho-tomate.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="shell">
+ <nav class="side" id="nav" aria-label="Módulos"></nav>
+ <main class="main" id="app"><p class="muted">Abrindo os dados…</p></main>
+</div>
+<div class="mb" id="mb" hidden><div class="md" id="md" role="dialog" aria-modal="true"></div></div>
+<div id="toast" role="status" hidden></div>
+<div id="tip" hidden></div>
+<script src="calculo.js"></script>
+<script src="exemplo.js"></script>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
